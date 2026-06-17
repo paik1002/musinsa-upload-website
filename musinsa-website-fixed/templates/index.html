@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>2026 SUMMER COLLECTION</h1>
+<div class="product-list">
+{% for p in products %}
+<div class="card">
+<img src="{{p.image}}" alt="{{p.name}}">
+<h3>{{p.name}}</h3>
+<p>{{"{:,}".format(p.price)}}원</p>
+</div>
+{% endfor %}
+</div>
+{% endblock %}

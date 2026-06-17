@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>상품목록</h1>
+<div class="product-list">
+{% for p in products %}
+<div class="card"><img src="{{p.image}}"><h3>{{p.name}}</h3><p>{{p.price}}원</p></div>
+{% endfor %}
+</div>
+{% endblock %}
